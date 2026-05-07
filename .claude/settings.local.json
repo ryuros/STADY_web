@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.figma.com)",
+      "Bash(claude mcp *)",
+      "mcp__figma__get_figma_data"
+    ]
+  }
+}

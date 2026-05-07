@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STADY – Concert Memory Log</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- React CDN -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- 1. 상수 & 데이터 (일반 JS — var로 전역 노출) -->
+  <script src="data.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- 2. 아이콘 -->
+  <script type="text/babel" src="icons.js"></script>
+
+  <!-- 3. 공통 컴포넌트 (StatusBar, GlassBtn, FAB, ConcertCard) -->
+  <script type="text/babel" src="shared.js"></script>
+
+  <!-- 4. 화면별 컴포넌트 -->
+  <script type="text/babel" src="MainScreen.js"></script>
+  <script type="text/babel" src="WriteScreen.js"></script>
+  <script type="text/babel" src="DetailScreen.js"></script>
+
+  <!-- 5. 앱 진입점 -->
+  <script type="text/babel" src="App.js"></script>
+</body>
+</html>

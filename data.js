@@ -1,0 +1,83 @@
+/* ── 디자인 토큰 ── */
+var C = {
+  primary:     '#6265FE',
+  primaryDark: '#595CF5',
+  navy:        '#000516',
+  title:       '#333333',
+  label:       '#55565A',
+  secondary:   '#64738F',
+  placeholder: '#687793',
+  lightBg:     '#F2F4F9',
+  lightBg2:    '#F5F8FF',
+  border:      '#DFE6F2',
+  white:       '#FFFFFF',
+  cardBg:      '#ECEFF1',
+  dayText:     '#222222',
+};
+
+var CARD_GRADIENTS = [
+  ['#C8CAFF', '#9699FF'],
+  ['#DDD0FF', '#B89DFF'],
+  ['#FFD6E8', '#FFB0CE'],
+  ['#C5F5E4', '#7DE3C2'],
+  ['#CFE6FF', '#8FC4FF'],
+];
+
+/* ── 가상 데이터 ── */
+var INIT_CONCERTS = [
+  {
+    id: 1, artist: 'KEY',
+    title: '2025 KEYLAND : Uncanny Valley in TOKYO',
+    date: '2025.11.29(土)', time: '18:00',
+    venue: '国立代々木競技場第一体育館',
+    seat: '2階北Fブロック 11列 13番',
+    setlist: ['Strange','Helium','CoolAs','Want Another','Killer','Rewind','One of Those Nights','Gasoline','Bad Love','Diamond'],
+    note: '케이랜드 첫 해외 공연. 도쿄의 밤이 정말 빛났다. Strange로 시작해서 완전 몰입했고 Bad Love에서 눈물이 났다.',
+    month: 'Nov', day: '29', photos: 9, audio: '20251129_KEYLAND.mp3',
+    accent: ['#C8CAFF','#9699FF'],
+  },
+  {
+    id: 2, artist: 'aespa',
+    title: 'SYNK : HYPER LINE',
+    date: '2024.03.23(土)', time: '18:00',
+    venue: 'KSPO DOME, 서울',
+    seat: '1층 B구역 12열 7번',
+    setlist: ['Supernova','Drama','Spicy','Girls','Black Mamba','Savage','Next Level'],
+    note: '첫 단독 콘서트. 카리나의 퍼포먼스가 압도적이었다. 에스파 세계관 완전 몰입.',
+    month: 'Mar', day: '23', photos: 12, audio: null,
+    accent: ['#DDD0FF','#B89DFF'],
+  },
+  {
+    id: 3, artist: 'IU',
+    title: 'H.E.R. WORLD TOUR IN SEOUL',
+    date: '2024.04.06(土)', time: '19:00',
+    venue: '올림픽주경기장, 서울',
+    seat: '2층 E구역 5열 22번',
+    setlist: ['Blueming','Celebrity','Strawberry Moon','LILAC','Palette','Through the Night','eight'],
+    note: '관객과의 교감이 따뜻했던 공연. LILAC에서 관객 모두 다 같이 울었다.',
+    month: 'Apr', day: '6', photos: 6, audio: '20240406_IU_HER.mp3',
+    accent: ['#FFD6E8','#FFB0CE'],
+  },
+  {
+    id: 4, artist: 'NewJeans',
+    title: 'Bunnies Camp 2024 Tokyo Dome',
+    date: '2024.11.22(金)', time: '18:00',
+    venue: 'Tokyo Dome, Tokyo',
+    seat: '1塁側 B指定 3列 15番',
+    setlist: ['Hype Boy','Attention','Cookie','OMG','Ditto','Super Shy','ETA','New Jeans'],
+    note: '도쿄돔 첫 한국 걸그룹 단독. 하이보이 오프닝에서 바로 심쿵.',
+    month: 'Nov', day: '22', photos: 15, audio: null,
+    accent: ['#C5F5E4','#7DE3C2'],
+  },
+  {
+    id: 5, artist: 'EXO',
+    title: 'EXO PLANET #6 – The EℓyXiOn',
+    date: '2024.01.13(土)', time: '17:00',
+    venue: 'KSPO DOME, 서울',
+    seat: '1층 D구역 8열 11번',
+    setlist: ['Power','Ko Ko Bop','Monster','Growl','Love Shot','Tempo',"Don't Fight the Feeling"],
+    note: '멤버들의 케미가 폭발했던 공연. POWER 떼창 구간은 평생 잊을 수 없다.',
+    month: 'Jan', day: '13', photos: 8, audio: '20240113_EXO.mp3',
+    accent: ['#CFE6FF','#8FC4FF'],
+  },
+];
